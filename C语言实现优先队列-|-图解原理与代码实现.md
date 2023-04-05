@@ -1,5 +1,3 @@
-# C语言实现优先队列 | 图解原理与代码实现
-
 > 优先队列（Priority Queue）是一种特殊的队列，队列中的元素以优先级进行排序，优先级高的先出列。
 
 ![优先队列 - 例子copy](https://ferost-myphotos.oss-cn-shenzhen.aliyuncs.com/%E4%BC%98%E5%85%88%E9%98%9F%E5%88%97%20-%20%E4%BE%8B%E5%AD%90copy.png)
